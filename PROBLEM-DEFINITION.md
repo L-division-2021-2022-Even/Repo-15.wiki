@@ -1,0 +1,22 @@
+# Question And Answers
+|Sl.No|Question|Answer|Objective|Function|Constraint|
+|-----|--------|------|---------|--------|----------|
+|1|What should be the main benefit of the model?|Picking and placing the items|yes|-|-|
+|2|What should be the maximum cost of the model?|within 2000Rs|-|-|yes|
+|3|What should be the deadline to complete the model?|90 days|-|-|yes|
+|4|Should the model be portable or fixed?|portable is more convenient|yes|-|-|
+|5|Should the model working be in motion or stationary?|Motion|-|yes|-|
+|6|What should be the dimensions of the model?|2ftx2ftx2ft|-|-|yes|
+|7|Weight of the model.|not more than 2kg|-|-|yes|
+|8|What type of items to be picked from the model?|Small packages|-|yes|-|
+|9|Weight of item to be picked.|around 100-200 grams|-|-|yes|
+|10|should the model rotate or not?|yes it should|yes|-|-|
+|11|Should the model have application access?|yes it should|yes|-|-|
+|12|Should it include manual control also?|yes if possible|yes|-|-|
+|13|Should the model include camera sensors?|not necessary|yes|-|-|
+|14|Should it give alert when its malfunctioning |not necessary|-|yes|-|
+|15|Will there be any person looking after it?|it depends|yes|-|-|
+|16|What kind of person is going to operate it if required?|it should be user friendly to everyone and easily operatable|yes|-|-|
+|17|Is there any other function the model should perform except that?|no only picking and placing|-|yes|-|
+|18|What are the service conditions the model is working under?|dry place,plane surface|-|-|yes|
+|19|Any other special specifications you have?|yes the model should be attractive too|yes|-|-|

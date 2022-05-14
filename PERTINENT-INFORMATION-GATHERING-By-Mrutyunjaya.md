@@ -1,0 +1,8 @@
+# PERTINENT INFORMATION GATHERING 
+## Need Statement
+VM Industry is in need of automatic pic and place bot to ease the process
+|Sl.No|Electronic Component|Mechanical Component|Working mechanism/principle|Links|
+|-----|--------------------|--------------------|---------------------------|-----|
+|1|Arduino|-|Arduino boards can detect inputs such as light on a sensor, a finger on a button, or a Twitter post and convert them to outputs such as turning on an LED, triggering a motor, or publishing anything online. By providing a set of instructions to the board's microcontroller, you may tell it what to do.|https://www.arduino.cc/en/Guide/Introduction|
+|2|-|DC Series Motor|A current-carrying conductor gains torque and has a tendency to move when kept in a magnetic field. In other words, when electric and magnetic fields collide, a mechanical force is created. DC motors operate according to this principle.|https://byjus.com/physics/dc-motor/#:~:text=Working%20principle%20of%20DC%20motor,which%20the%20DC%20motors%20work.|
+|3|Sensor|-|A sensor is an electronic device that responds to environmental input such as heat, light, motion, temperature, pressure, and moisture. Currents and voltages are switched using sensors. Vcc, GND, and output are the three terminals on every sensor. Vcc is used to power the sensor; ground is utilised to give a fixed negative reference; and the sensor's output is analogue. However, certain sensors may have many output terminals.|https://www.elprocus.com/tilt-sensor-types-working-principle-and-its-applications/#:~:text=A%20sensor%20is%20a%20device,%3A%20Vcc%2C%20GND%20and%20output.|

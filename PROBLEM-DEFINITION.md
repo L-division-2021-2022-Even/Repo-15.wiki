@@ -21,3 +21,6 @@
 |18|Is there any other function the model should perform except that?|no only picking and placing|-|yes|-|
 |19|What are the service conditions the model is working under?|dry place,plane surface|-|-|yes|
 |20|Any other special specifications you have?|yes the model should be attractive too|yes|-|-|
+
+## PROBLEM DEFINATION
+Design a pick n place bot which can pick the small packages and keep it at the desired place in motion and can be portable ,user friendly and easy to use .The machine should not exceed the dimension of 2ft*2ft*2ft and 2kg of weight and within the budget of 2000Rs .The device should be working on battery for ease and can work in absence of any person with an attractive outlook.

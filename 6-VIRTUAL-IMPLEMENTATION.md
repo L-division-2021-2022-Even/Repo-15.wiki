@@ -10,12 +10,12 @@
 
 
 # Bill Of Materials
-|SL. No.|Sub System|Material|Bill|Quantity|
-|-------|----------|--------|----|--------|
-|1|Motion of Object|Aurdino|1300/-|1|
-|||DC Motor|100/-|1|
-|||IR Sensor|55/-|1|
-|||PIR Sensor|60/-|1|
-|||Wheels||4|
-|||Conveyor Belt|600/-|1|
-|||Acrylic Sheet|200/-||
+|SL. No.|Sub System|Material|Quantity|Specification|Bill|
+|-------|----------|--------|--------|-------------|----|
+|1|Motion of Object|Aurdino|1|Aurdino Mega 2560|1300/-|
+|||DC Motor|1||100/-|
+|||IR Sensor|1||60/-|
+|||PIR Sensor|1||55/-|
+|||Wheels|4|||
+|||Conveyor Belt|1||
+|||Acrylic Sheet|||200/-|

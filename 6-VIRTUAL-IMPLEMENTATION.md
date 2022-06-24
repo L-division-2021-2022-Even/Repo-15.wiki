@@ -8,9 +8,8 @@
 |04| Alerts| Chinmayi Halbhavi,Chandrashekhar Angadi,Mrutyunjaya Hunashimarad,K Netravathi|
 
 
-# MOTION OF THE OBJECT
 
-## Bill Of Materials
+# Bill Of Materials
 |SL. No.|Sub System|Material|Bill|Quantity|
 |-------|----------|--------|----|--------|
 |1|Motion of Object|Aurdino|1300/-|1|
@@ -19,3 +18,4 @@
 |||PIR Sensor|60/-|1|
 |||Wheels||4|
 |||Conveyor Belt|600/-|1|
+|||Acrylic Sheet|200/-||

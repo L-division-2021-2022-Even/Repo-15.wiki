@@ -14,8 +14,12 @@
 |-------|----------|--------|--------|-------------|----|
 |1|Motion of Object|Aurdino|1|Aurdino Mega 2560|1300/-|
 |||DC Motor|1||100/-|
+|||Relay|1||90/-|
 |||IR Sensor|1||60/-|
 |||PIR Sensor|1||55/-|
 |||Wheels|4|||
 |||Conveyor Belt|1||
 |||Acrylic Sheet|||200/-|
+|||Bread Board|1||80/-|
+|||Jumper Wire|||70/-|
+|||Power Adapter|1||250/-|
